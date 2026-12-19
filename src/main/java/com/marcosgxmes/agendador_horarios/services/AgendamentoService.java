@@ -42,6 +42,7 @@ public class AgendamentoService {
     return agendamentoRepository.findByDataHoraAgendamentoBetween( primeiraHoraDia, horaFinalDia);
   }
 
+  // EDITAR UM AGENDAMENTO
   public AgendamentoEntity alterarAgendamento(AgendamentoEntity agendamento, String cliente, LocalDateTime dataHoraAgendamento) {
     AgendamentoEntity agenda = agendamentoRepository.findByDataHoraAgendamentoAndCliente(dataHoraAgendamento, cliente);
 
