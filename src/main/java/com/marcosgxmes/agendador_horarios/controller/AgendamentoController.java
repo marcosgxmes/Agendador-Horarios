@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.List;
 
 @RestController       // API REST
 @RequestMapping("/agendamentos")
@@ -32,7 +33,7 @@ public class AgendamentoController {
   }
 
   @GetMapping
-  public ResponseEntity<AgendamentoEntity> buscarAgendamentosDia(@RequestParam LocalDate data) {
+  public ResponseEntity<List<AgendamentoEntity>> buscarAgendamentosDia(@RequestParam LocalDate data) {
     return ResponseEntity.ok().body(agendamentoService.buscarAgendamentosDia(data));
   }
 
