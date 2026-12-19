@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.List;
 import java.util.Objects;
 
 @Service
@@ -35,7 +36,7 @@ public class AgendamentoService {
   }
 
   // BUSCAR TODOS AGENDAMENTOS DO DIA
-  public AgendamentoEntity buscarAgendamentosDia(LocalDate data) {
+  public List<AgendamentoEntity> buscarAgendamentosDia(LocalDate data) {
     LocalDateTime primeiraHoraDia = data.atStartOfDay();
     LocalDateTime horaFinalDia = data.atTime(23, 59, 59);
 
