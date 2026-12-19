@@ -9,7 +9,8 @@ import org.springframework.web.bind.annotation.*;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-@RestController        // API REST
+@RestController       // API REST
+@RequestMapping("/agendamentos")
 @RequiredArgsConstructor // CONSTRUTORES DE INJEÇÃO DE DEPENDÊNCIA
 
 public class AgendamentoController {
